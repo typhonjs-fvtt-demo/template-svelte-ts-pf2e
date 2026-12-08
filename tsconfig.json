@@ -3,10 +3,9 @@
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "target": "ES2022",
-    "baseUrl": ".",
 
     "types": [
-      "foundry-pf2e",
+      "@7h3laughingman/pf2e-types",
       "@typhonjs-fvtt/runtime/types/fvtt-shim/pf2e"
     ],
 
